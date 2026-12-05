@@ -1,252 +1,186 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Federico Cabrera | Página Personal</title>
+  <title>Federico Cabrera · Diseño web y automatización · Mendoza</title>
+  <meta name="description" content="Federico Cabrera, desarrollador web en Mendoza: páginas web para negocios, catálogos autogestionables, mantenimiento mensual y automatización de procesos. Mirá trabajos reales y escribime por WhatsApp.">
+  <link rel="canonical" href="https://federico-cabrera.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Federico Cabrera · Diseño web y automatización · Mendoza">
+  <meta property="og:description" content="Páginas web para negocios, catálogos autogestionables y mantenimiento mensual. Trabajos reales y contacto directo.">
+  <meta property="og:image" content="https://federico-cabrera.vercel.app/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-  <header class="header">
-    <nav class="navbar">
-      <h1>Federico Cabrera</h1>
+<header class="header">
+  <nav class="navbar">
+    <a href="#inicio" class="logo">Federico <span>Cabrera</span></a>
+    <ul class="nav-links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#trabajos">Trabajos</a></li>
+      <li><a href="#proceso">Cómo trabajo</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
 
-      <ul class="nav-links">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#sobre-mi">Sobre mí</a></li>
-        <li><a href="#cv">CV</a></li>
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#certificados">Certificados</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </nav>
-  </header>
+<main>
 
-  <main>
-
-    <section id="inicio" class="hero">
-      <div class="hero-content">
-        <p class="etiqueta">Página personal</p>
-
-        <h2>Desarrollo de Software & Administración Pública</h2>
-
-        <p>
-          Soy Federico Cabrera. Actualmente me encuentro en formación en desarrollo de software,
-          con interés en tecnología, inteligencia artificial, automatización y mejora de procesos administrativos.
-        </p>
-
+  <section id="inicio" class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="etiqueta">Desarrollo web · Mendoza, Argentina</p>
+        <h1>Páginas web que <em>trabajan</em> para tu negocio.</h1>
+        <p class="lead">Soy Federico Cabrera. Diseño y programo sitios rápidos, pensados para el celular y fáciles de mantener: landings, catálogos con pedido por WhatsApp y paneles para que cargues tus propios productos. Y después me quedo: mantenimiento mensual para que tu web no se quede vieja.</p>
         <div class="botones">
-          <a href="#cv" class="btn principal">Ver CV</a>
-          <a href="#contacto" class="btn secundario">Contacto</a>
+          <a href="https://wa.me/5492615523087?text=Hola%20Federico!%20Vi%20tu%20portafolio%20y%20quiero%20consultar%20por%20una%20p%C3%A1gina%20web" class="btn principal" target="_blank" rel="noopener noreferrer">Escribime por WhatsApp</a>
+          <a href="#trabajos" class="btn secundario">Ver trabajos ↓</a>
         </div>
+        <ul class="hero-points">
+          <li>Diseño a medida</li><li>Pensado para celular</li><li>Mantenimiento mensual</li>
+        </ul>
       </div>
-    </section>
+      <figure class="hero-shot">
+        <img src="img/case_marykay.webp" width="960" height="600" alt="Captura del catálogo online de Mary Kay hecho para una consultora independiente">
+      </figure>
+    </div>
+  </section>
 
-    <section id="sobre-mi" class="section">
-      <h2>Sobre mí</h2>
-
-      <p>
-        Cuento con más de 15 años de experiencia en el ámbito judicial, especialmente en tareas
-        administrativas, documentación, organización de información y atención al público.
-      </p>
-
-      <p>
-        Actualmente estoy orientando mi formación hacia el desarrollo de software, la inteligencia
-        artificial, la automatización documental y el análisis de datos aplicados a procesos reales de trabajo.
-      </p>
-    </section>
-
-    <section id="cv" class="section">
-      <h2>CV profesional</h2>
-
-      <div class="cv-box">
-        <h3>Perfil profesional</h3>
-
-        <p>
-          Profesional con experiencia en administración pública, gestión documental, tramitación
-          de oficios y organización operativa. En etapa de formación técnica en desarrollo de software,
-          con interés en integrar herramientas digitales para mejorar procesos laborales.
-        </p>
+  <section id="servicios" class="section">
+    <div class="wrap">
+      <p class="etiqueta">Servicios</p>
+      <h2>Qué puedo hacer por vos</h2>
+      <div class="grid servicios">
+        <article class="card">
+          <span class="icono" aria-hidden="true">⚡</span>
+          <h3>Landing para tu negocio</h3>
+          <p>Una página clara con lo que hacés, tus precios, ubicación con Google Maps y botón directo a WhatsApp. Lista en días.</p>
+          <p class="precio">Desde $80.000</p>
+        </article>
+        <article class="card">
+          <span class="icono" aria-hidden="true">🛍️</span>
+          <h3>Catálogo autogestionable</h3>
+          <p>Tus productos con fotos y precios, carrito que arma el pedido por WhatsApp y un panel privado para cambiar precios y stock sin depender de nadie.</p>
+          <p class="precio">A medida</p>
+        </article>
+        <article class="card">
+          <span class="icono" aria-hidden="true">🛠️</span>
+          <h3>Mantenimiento mensual</h3>
+          <p>Actualizaciones, campañas de temporada (Navidad, verano), seguridad, velocidad y un reporte de visitas para que sepas qué funciona.</p>
+          <p class="precio">Abono mensual</p>
+        </article>
+        <article class="card">
+          <span class="icono" aria-hidden="true">🤖</span>
+          <h3>Automatización</h3>
+          <p>Scripts en Python e integración de APIs para ahorrar horas de trabajo administrativo: planillas, documentos y reportes que se arman solos.</p>
+          <p class="precio">A medida</p>
+        </article>
       </div>
+    </div>
+  </section>
 
-      <div class="grid">
-
-        <article class="card">
-          <h3>Experiencia laboral</h3>
-
-          <h4>Auxiliar Administrativo</h4>
-          <p><strong>Poder Judicial de Mendoza</strong></p>
-          <p>
-            Redacción, confección, control formal y tramitación de documentación judicial.
-            Participación en propuestas de automatización documental, uso de Python, APIs
-            y análisis de bases de datos.
-          </p>
-
-          <h4>Encargado de Atención al Cliente</h4>
-          <p><strong>Complejo de Pádel</strong></p>
-          <p>
-            Gestión de caja, facturación, arqueos diarios, coordinación de turnos,
-            atención al cliente y supervisión operativa.
-          </p>
+  <section id="trabajos" class="section alt">
+    <div class="wrap">
+      <p class="etiqueta">Trabajos reales</p>
+      <h2>Proyectos publicados</h2>
+      <div class="casos">
+        <article class="caso">
+          <a href="https://marykay-nelida.vercel.app/" target="_blank" rel="noopener noreferrer" class="caso-img"><img src="img/case_marykay.webp" width="960" height="600" alt="Catálogo online de Mary Kay" loading="lazy" decoding="async"></a>
+          <div class="caso-body">
+            <span class="chip">Catálogo + panel</span>
+            <h3>Catálogo Mary Kay para una consultora independiente</h3>
+            <p>Más de 150 productos con fotos, buscador, carrito que envía el pedido por WhatsApp, sección de regalos de temporada y un panel privado para precios, stock, ventas y estadísticas de visitas.</p>
+            <a href="https://marykay-nelida.vercel.app/" target="_blank" rel="noopener noreferrer" class="link">Ver sitio ↗</a>
+          </div>
         </article>
-
-        <article class="card">
-          <h3>Formación académica</h3>
-
-          <h4>Tecnicatura Superior en Desarrollo de Software</h4>
-          <p>IES 9-008 Manuel Belgrano — En curso.</p>
-
-          <h4>Ingeniería en Computación</h4>
-          <p>Universidad Tecnológica Nacional — estudios iniciales.</p>
-
-          <h4>Traductorado de Inglés</h4>
-          <p>Universidad del Aconcagua — estudios iniciales.</p>
+        <article class="caso">
+          <a href="https://padelhorizonte.vercel.app/" target="_blank" rel="noopener noreferrer" class="caso-img"><img src="img/case_padel.webp" width="960" height="600" alt="Sitio de dos complejos de pádel en Guaymallén" loading="lazy" decoding="async"></a>
+          <div class="caso-body">
+            <span class="chip">Sitio multi-sede</span>
+            <h3>Padel Horizonte y Power Padel</h3>
+            <p>Portada para dos complejos de pádel de Guaymallén, con una página propia para cada sede, tarifas, horarios, mapa, reservas por WhatsApp y datos para aparecer mejor en Google.</p>
+            <a href="https://padelhorizonte.vercel.app/" target="_blank" rel="noopener noreferrer" class="link">Ver sitio ↗</a>
+          </div>
         </article>
-
-        <article class="card">
-          <h3>Skills técnicas</h3>
-
-          <ul>
-            <li>HTML y CSS</li>
-            <li>Python</li>
-            <li>Linux</li>
-            <li>VirtualBox</li>
-            <li>Git y GitHub</li>
-            <li>Integración de APIs</li>
-            <li>Arquitecturas de software</li>
-            <li>Microsoft Office avanzado</li>
-          </ul>
+        <article class="caso">
+          <a href="https://zondabytes.com.ar/" target="_blank" rel="noopener noreferrer" class="caso-img"><img src="img/case_zonda.webp" width="960" height="600" alt="Sitio de Zonda Bytes, agencia de páginas web de Mendoza" loading="lazy" decoding="async"></a>
+          <div class="caso-body">
+            <span class="chip">Marca propia</span>
+            <h3>Zonda Bytes</h3>
+            <p>Mi agencia de páginas web para negocios de Mendoza: planes, preguntas frecuentes, asistente de consultas y contacto directo.</p>
+            <a href="https://zondabytes.com.ar/" target="_blank" rel="noopener noreferrer" class="link">Ver sitio ↗</a>
+          </div>
         </article>
-
-        <article class="card">
-          <h3>Inteligencia artificial e idiomas</h3>
-
-          <h4>Inteligencia Artificial</h4>
-          <p>
-            Uso de herramientas generativas, reconocimiento de patrones, automatización
-            de tareas e ingeniería de prompts.
-          </p>
-
-          <h4>Inglés</h4>
-          <p>
-            Lectura avanzada de textos técnicos. Escritura y conversación en nivel intermedio.
-          </p>
-        </article>
-
       </div>
-    </section>
+      <p class="mas">También hago software propio y de código abierto, como <a href="https://github.com/federicocabrera1978-svg/cabrechess" target="_blank" rel="noopener noreferrer">CabreChess</a>, un juego de ajedrez en Python con IA, análisis y reloj.</p>
+    </div>
+  </section>
 
-    <section id="proyectos" class="section">
-      <h2>Mis proyectos</h2>
+  <section id="proceso" class="section">
+    <div class="wrap">
+      <p class="etiqueta">Cómo trabajo</p>
+      <h2>Simple y sin vueltas</h2>
+      <ol class="pasos">
+        <li><b>Charlamos</b><span>Me contás tu negocio por WhatsApp y qué necesitás.</span></li>
+        <li><b>Boceto</b><span>Te muestro una primera versión para que opines antes de seguir.</span></li>
+        <li><b>Publicación</b><span>Ajustamos los detalles y la web sale online.</span></li>
+        <li><b>Mantenimiento</b><span>Sigo cerca: cambios, campañas y mejoras cada mes.</span></li>
+      </ol>
+    </div>
+  </section>
 
-      <div class="grid">
-
-        <article class="card">
-          <h3>Página personal</h3>
-          <p>
-            Proyecto inicial realizado con HTML y CSS para practicar estructura, diseño responsive
-            y publicación mediante GitHub Pages.
-          </p>
-        </article>
-
-        <article class="card">
-          <h3>Automatización documental</h3>
-          <p>
-            Exploración de herramientas para automatizar tareas administrativas, clasificar información
-            y mejorar la gestión de documentos.
-          </p>
-        </article>
-
-        <article class="card">
-          <h3>Análisis de datos</h3>
-          <p>
-            Práctica orientada al reconocimiento de patrones, organización de bases de datos
-            y uso de herramientas tecnológicas para el trabajo cotidiano.
-          </p>
-        </article>
-
+  <section id="sobre-mi" class="section alt">
+    <div class="wrap sobre">
+      <div>
+        <p class="etiqueta">Sobre mí</p>
+        <h2>Detrás de las páginas</h2>
+        <p>Tengo más de 15 años de experiencia en el Poder Judicial de Mendoza, en gestión documental, organización de información y atención al público. Esa experiencia me enseñó a ordenar procesos y a escuchar lo que realmente necesita cada persona.</p>
+        <p>Estudio la Tecnicatura Superior en Desarrollo de Software (IES 9-008 Manuel Belgrano) y trabajo con HTML, CSS, JavaScript, Python, Git y bases de datos, además de herramientas de inteligencia artificial para automatizar tareas.</p>
       </div>
-    </section>
-
-    <section id="certificados" class="section certificados">
-  <h2>Certificados</h2>
-
-  <div class="certificados-grid">
-
-    <article class="certificado-card">
-      <h3>Speed Up Data Analysis and Presentation Building</h3>
-      <p>Certificado emitido por Google a través de Coursera.</p>
-      <a href="https://coursera.org/share/5859185418ebef96998837e7f33672ca" target="_blank" rel="noopener noreferrer">
-        Ver certificado
-      </a>
-    </article>
-
-    <article class="certificado-card">
-      <h3>Design Prompts for Everyday Work Tasks</h3>
-      <p>Certificado emitido por Google a través de Coursera.</p>
-      <a href="https://coursera.org/share/40ed6e9b95d8652e28a36bf1b5c11165" target="_blank" rel="noopener noreferrer">
-        Ver certificado
-      </a>
-    </article>
-
-    <article class="certificado-card">
-      <h3>Start Writing Prompts like a Pro</h3>
-      <p>Certificado emitido por Google a través de Coursera.</p>
-      <a href="https://coursera.org/share/c1de0d1c5e31b8d0d8d03021dec097ff" target="_blank" rel="noopener noreferrer">
-        Ver certificado
-      </a>
-    </article>
-
-    <article class="certificado-card">
-      <h3>Maximize Productivity With AI Tools</h3>
-      <p>Certificado emitido por Google a través de Coursera.</p>
-      <a href="https://coursera.org/share/ef1226a9d3da2a00d0646ff58f72a58b" target="_blank" rel="noopener noreferrer">
-        Ver certificado
-      </a>
-    </article>
-
-    <article class="certificado-card">
-      <h3>Introduction to AI</h3>
-      <p>Certificado emitido por Google a través de Coursera.</p>
-      <a href="https://coursera.org/share/22dfbaccf2d8d72ddaaace19880a2c16" target="_blank" rel="noopener noreferrer">
-        Ver certificado
-      </a>
-    </article>
-
-    <article class="certificado-card en-curso">
-      <h3>Ciberseguridad</h3>
-      <p>Curso actualmente en progreso a través de Coursera.</p>
-      <span>En curso</span>
-    </article>
-
-  </div>
-</section>
-
-    <section id="contacto" class="section contacto">
-      <h2>Contacto</h2>
-
-      <p>
-        Podés visitar mi perfil de GitHub para ver mis prácticas y proyectos.
-      </p>
-
-      <div class="botones contacto-botones">
-        <a href="https://github.com/federicocabrera1978-svg" target="_blank" rel="noopener noreferrer" class="btn principal">
-          Ver GitHub
-        </a>
-
-        <a href="https://www.linkedin.com/in/federico-cabrera-8110512b6/" target="_blank" rel="noopener noreferrer" class="btn linkedin">
-          Ver LinkedIn
-        </a>
+      <div class="card">
+        <h3>Certificados</h3>
+        <ul class="certs">
+          <li><a href="https://coursera.org/share/5859185418ebef96998837e7f33672ca" target="_blank" rel="noopener noreferrer">Speed Up Data Analysis and Presentation Building</a> <small>Google · Coursera</small></li>
+          <li><a href="https://coursera.org/share/40ed6e9b95d8652e28a36bf1b5c11165" target="_blank" rel="noopener noreferrer">Design Prompts for Everyday Work Tasks</a> <small>Google · Coursera</small></li>
+          <li><a href="https://coursera.org/share/c1de0d1c5e31b8d0d8d03021dec097ff" target="_blank" rel="noopener noreferrer">Start Writing Prompts like a Pro</a> <small>Google · Coursera</small></li>
+          <li><a href="https://coursera.org/share/ef1226a9d3da2a00d0646ff58f72a58b" target="_blank" rel="noopener noreferrer">Maximize Productivity With AI Tools</a> <small>Google · Coursera</small></li>
+          <li><a href="https://coursera.org/share/22dfbaccf2d8d72ddaaace19880a2c16" target="_blank" rel="noopener noreferrer">Introduction to AI</a> <small>Google · Coursera</small></li>
+          <li>Ciberseguridad <small>Coursera · en curso</small></li>
+        </ul>
       </div>
-    </section>
+    </div>
+  </section>
 
-  </main>
+  <section id="contacto" class="section contacto">
+    <div class="wrap">
+      <p class="etiqueta">Contacto</p>
+      <h2>¿Hablamos de tu web?</h2>
+      <p class="lead">Escribime y te respondo personalmente.</p>
+      <div class="botones">
+        <a href="https://wa.me/5492615523087?text=Hola%20Federico!%20Vi%20tu%20portafolio%20y%20quiero%20consultar%20por%20una%20p%C3%A1gina%20web" class="btn principal" target="_blank" rel="noopener noreferrer">WhatsApp 261 552-3087</a>
+        <a href="mailto:zondabytes@gmail.com" class="btn secundario">zondabytes@gmail.com</a>
+      </div>
+      <ul class="redes">
+        <li><a href="https://www.instagram.com/fede.cabrera.dev/" target="_blank" rel="noopener noreferrer">Instagram @fede.cabrera.dev</a></li>
+        <li><a href="https://github.com/federicocabrera1978-svg" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/federico-cabrera-8110512b6/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://zondabytes.com.ar/" target="_blank" rel="noopener noreferrer">zondabytes.com.ar</a></li>
+      </ul>
+    </div>
+  </section>
 
-  <footer class="footer">
-    <p>&copy; 2026 Federico Cabrera. Página creada como práctica de desarrollo web.</p>
-  </footer>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Federico Cabrera · Mendoza, Argentina</p>
+</footer>
 
 </body>
 </html>
